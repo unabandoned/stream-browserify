@@ -2,7 +2,6 @@
   "name": "@unabandoned/stream-browserify",
   "version": "4.0.3",
   "files": [
-    "CHANGELOG.md",
     "index.js"
   ],
   "description": "the stream module from node core for browsers",
