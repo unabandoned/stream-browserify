@@ -4,6 +4,13 @@ All notable changes to this project will be documented in this file.
 
 This project adheres to [Semantic Versioning](http://semver.org/).
 
+## [4.0.4](https://github.com/unabandoned/stream-browserify/compare/stream-browserify-v4.0.3...stream-browserify-v4.0.4) (2026-12-25)
+
+
+### Dependencies & maintenance
+
+* ship only runtime files ([#35](https://github.com/unabandoned/stream-browserify/issues/35)) ([c4461bc](https://github.com/unabandoned/stream-browserify/commit/c4461bc199c256bd496f9460f4957e0ad9dcd47e))
+
 ## [4.0.3](https://github.com/unabandoned/stream-browserify/compare/stream-browserify-v4.0.2...stream-browserify-v4.0.3) (2026-10-09)
 
 
